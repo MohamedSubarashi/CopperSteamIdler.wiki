@@ -1,0 +1,4 @@
+- [Home](Home)
+- [Download](https://github.com/MohamedSubarashi/CopperSteamIdler/releases/latest)
+- [Steam group](https://steamcommunity.com/groups/coppersteamidler)
+- [Donate](https://ko-fi.com/mohamedsubarashi)
