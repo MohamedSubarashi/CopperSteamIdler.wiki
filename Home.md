@@ -63,6 +63,23 @@ If you need to paste the value manually:
 - Pause / resume / skip, blacklist, per-game drop counters and a progress bar.
 - On completion: do nothing, shut down, sleep or hibernate.
 - Session and lifetime statistics.
+- Interface languages (see below).
+
+## Languages
+
+The interface can be displayed in:
+
+| Language | Notes |
+| --- | --- |
+| English | source language |
+| Français | |
+| Español | |
+| Português (Brasil) | |
+| العربية | full right-to-left mirroring |
+
+Choose the language under **Settings → Interface Language**. The first entry,
+**System default**, follows your Windows locale; any other choice takes effect
+after you restart the application.
 
 ## Troubleshooting
 
